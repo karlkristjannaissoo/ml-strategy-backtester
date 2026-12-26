@@ -3,7 +3,7 @@
 A desktop tool that backtests classic trading strategies on historical
 stock data, with and without an XGBoost filter.
 
-![Screenshot](screenshot.png)
+(screenshot.png)
 
 ## What it does
 
